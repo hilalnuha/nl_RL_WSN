@@ -47,4 +47,4 @@ The EER-RL baseline follows V. K. Mutombo, S. Lee, J. Lee, and J. Hong, "EER-RL:
 
 ## Contact
 
-Hilal H. Nuha, School of Computing, Telkom University, Bandung, Indonesia — hilalnuha@telkomuniversity.ac.id
+Hilal H. Nuha, School of Computing, Telkom University, Bandung, Indonesia — hilalhnuha2@gmail.com
