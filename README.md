@@ -35,8 +35,21 @@ $V$ is the routing value, $\eta$ the learning rate, $\beta$ the discount factor,
 | `eerl5_res.mat` | SEER-RL (sine) |
 | `leach_res.mat` | LEACH |
 | `pegasis_res.mat` | PEGASIS |
+| `sim_eerrl.py` | Simple Python simulation of EER-RL, SEER-RL, QEER-RL |
 
 Run `runall` in MATLAB from the repository folder.
+
+## Python simulation
+
+`sim_eerrl.py` is a simple, self-contained simulation of the three mappings (simplified model, so numbers differ from the paper).
+
+```bash
+pip install numpy matplotlib
+python sim_eerrl.py                      # 100 nodes, 5000 rounds
+python sim_eerrl.py --nodes 50 --seed 2  # other settings
+```
+
+It prints FND, operating nodes, and mean energy per round for each mapping, and saves `sim_result.png`.
 
 ## Citation
 
