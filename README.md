@@ -36,12 +36,13 @@ $V$ is the routing value, $\eta$ the learning rate, $\beta$ the discount factor,
 | `leach_res.mat` | LEACH |
 | `pegasis_res.mat` | PEGASIS |
 | `sim_eerrl.py` | Simple Python simulation of EER-RL, SEER-RL, QEER-RL |
+| `sim_eerrl.m` | Same simple simulation in MATLAB/Octave |
 
 Run `runall` in MATLAB from the repository folder.
 
-## Python simulation
+## Simple simulation (Python / MATLAB)
 
-`sim_eerrl.py` is a simple, self-contained simulation of the three mappings (simplified model, so numbers differ from the paper).
+`sim_eerrl.py` and `sim_eerrl.m` are simple, self-contained simulations of the three mappings (simplified model, so numbers differ from the paper).
 
 ```bash
 pip install numpy matplotlib
@@ -49,7 +50,12 @@ python sim_eerrl.py                      # 100 nodes, 5000 rounds
 python sim_eerrl.py --nodes 50 --seed 2  # other settings
 ```
 
-It prints FND, operating nodes, and mean energy per round for each mapping, and saves `sim_result.png`.
+```matlab
+sim_eerrl                 % 100 nodes, 5000 rounds
+sim_eerrl(50, 3000, 2)    % nodes, rounds, seed
+```
+
+Both print FND, operating nodes, and mean energy per round for each mapping, and save a figure (`sim_result.png` / `sim_result_matlab.png`).
 
 ## Citation
 
